@@ -7,7 +7,8 @@
 
 ## 👨‍💻 Team
 **Nemala Jayaram Satya Santosh**  
-EEE Undergraduate | Pragati Institute of Technology  
+**Challarapu Durga Sai Varshini**
+EEE Undergraduate | Pragati Engineering College
 
 ---
 
